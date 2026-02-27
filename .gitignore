@@ -205,3 +205,12 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# JutsuVision specific
+jutsu_venv/
+models/
+jutsu_data/
+*.pkl
+*.json
+/tmp/
+
